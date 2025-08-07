@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mom And Child Baby Shop</title>
+    <meta name="description" content="MomAndChild Baby Shop - Konsultasi gratis produk bayi dengan pengalaman 25+ tahun. 4 toko di Semarang, solusi lengkap kebutuhan bayi Anda.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700;800&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <button onclick="openWhatsApp('Halo! Saya ingin konsultasi gratis tentang produk bayi.')" class="whatsapp-btn">
+            <i data-lucide="message-circle"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-text"><span class="logo-charcoal">Mom</span><span class="logo-orange">&</span><span class="logo-orange">Child</span></span>
+                </div>
+                
+                <div class="nav-links desktop-only">
+                    <a href="#home" class="nav-link active">Beranda</a>
+                    <a href="#trust" class="nav-link">Kepercayaan</a>
+                    <a href="#consultation" class="nav-link">Konsultasi</a>
+                    <a href="#products" class="nav-link">Produk</a>
+                    <a href="#locations" class="nav-link">Lokasi</a>
+                </div>
+
+                <div class="nav-actions">
+                    <i data-lucide="search" class="nav-icon"></i>
+                    <i data-lucide="heart" class="nav-icon"></i>
+                    <div class="cart-icon">
+                        <i data-lucide="shopping-bag" class="nav-icon"></i>
+                        <span class="cart-badge">0</span>
+                    </div>
+                    
+                    <button class="mobile-menu-btn mobile-only" onclick="toggleMobileMenu()">
+                        <i data-lucide="menu" id="menu-icon"></i>
+                        <i data-lucide="x" id="close-icon" style="display: none;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <div class="mobile-menu-content">
+                <a href="#home" class="mobile-nav-link" onclick="closeMobileMenu()">Beranda</a>
+                <a href="#trust" class="mobile-nav-link" onclick="closeMobileMenu()">Kepercayaan</a>
+                <a href="#consultation" class="mobile-nav-link" onclick="closeMobileMenu()">Konsultasi</a>
+                <a href="#products" class="mobile-nav-link" onclick="closeMobileMenu()">Produk</a>
+                <a href="#locations" class="mobile-nav-link" onclick="closeMobileMenu()">Lokasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">Konsultasi Gratis</div>
+                        <h1 class="hero-title">Konsultasi Gratis untuk Ibu Muda</h1>
+                        <h2 class="hero-subtitle">25+ tahun membantu ibu memilih produk terbaik</h2>
+                        <p class="hero-description">Dapatkan saran ahli dari tim berpengalaman kami. Konsultasi gratis untuk semua kebutuhan bayi Anda.</p>
+                        <div class="hero-actions">
+                            <button onclick="openWhatsApp('Halo! Saya ingin konsultasi gratis tentang produk bayi. Bisakah Anda membantu?')" class="btn-coral">Chat WhatsApp Sekarang</button>
+                            <button class="btn-secondary">
+                                <i data-lucide="play"></i>
+                                <span>Tonton Video</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Konsultasi Gratis">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">4 Toko</div>
+                        <h1 class="hero-title">4 Toko di Semarang</h1>
+                        <h2 class="hero-subtitle">Layanan terdekat dengan Anda</h2>
+                        <p class="hero-description">Kunjungi toko kami untuk melihat produk langsung dan dapatkan saran dari tim ahli kami.</p>
+                        <div class="hero-actions">
+                            <button onclick="scrollToSection('locations')" class="btn-coral">Lihat Lokasi</button>
+                            <button class="btn-secondary">
+                                <i data-lucide="play"></i>
+                                <span>Tonton Video</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.pexels.com/photos/1257110/pexels-photo-1257110.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="4 Toko di Semarang">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">Kualitas Tinggi</div>
+                        <h1 class="hero-title">Produk Berkualitas Tinggi</h1>
+                        <h2 class="hero-subtitle">Terpercaya sejak 1999</h2>
+                        <p class="hero-description">Dari popok hingga mainan, kami menyediakan semua kebutuhan bayi dengan standar kualitas tertinggi.</p>
+                        <div class="hero-actions">
+                            <button onclick="scrollToSection('products')" class="btn-coral">Lihat Produk</button>
+                            <button class="btn-secondary">
+                                <i data-lucide="play"></i>
+                                <span>Tonton Video</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.pexels.com/photos/1166473/pexels-photo-1166473.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Produk Berkualitas">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation Arrows -->
+        <button class="hero-nav-btn hero-prev" onclick="prevSlide()">
+            <i data-lucide="chevron-left"></i>
+        </button>
+        <button class="hero-nav-btn hero-next" onclick="nextSlide()">
+            <i data-lucide="chevron-right"></i>
+        </button>
+        
+        <!-- Slide Indicators -->
+        <div class="hero-indicators">
+            <button class="indicator active" onclick="goToSlide(0)"></button>
+            <button class="indicator" onclick="goToSlide(1)"></button>
+            <button class="indicator" onclick="goToSlide(2)"></button>
+        </div>
+    </section>
+
+    <!-- Trust Indicators Section -->
+    <section id="trust" class="section trust-section" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mengapa Memilih Kami?</h2>
+                <p class="section-subtitle">Terpercaya oleh ribuan keluarga di Semarang sejak 1999</p>
+            </div>
+            
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon">
+                        <i data-lucide="star"></i>
+                    </div>
+                    <div class="trust-number">25+</div>
+                    <div class="trust-label">Tahun Pengalaman</div>
+                    <div class="trust-description">Terpercaya sejak 1999</div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="trust-icon green">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <div class="trust-number">10K+</div>
+                    <div class="trust-label">Keluarga Terbantu</div>
+                    <div class="trust-description">Ribuan ibu mempercayai kami</div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="trust-icon light-green">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <div class="trust-number">4</div>
+                    <div class="trust-label">Lokasi Toko</div>
+                    <div class="trust-description">Tersebar di Semarang</div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="trust-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="trust-number">100%</div>
+                    <div class="trust-label">Konsultasi Gratis</div>
+                    <div class="trust-description">Tanpa biaya tambahan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Process Section -->
+    <section id="consultation" class="section consultation-section" style="background-color: var(--color-warm-gray);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proses Konsultasi Gratis</h2>
+                <p class="section-subtitle">Mudah dan cepat, hanya 3 langkah untuk mendapatkan saran terbaik</p>
+            </div>
+            
+            <div class="consultation-grid">
+                <div class="consultation-card">
+                    <div class="consultation-step">1</div>
+                    <div class="consultation-icon">
+                        <i data-lucide="message-circle"></i>
+                    </div>
+                    <h3 class="consultation-title">Hubungi Kami</h3>
+                    <p class="consultation-description">Kirim pesan WhatsApp untuk konsultasi gratis</p>
+                </div>
+                
+                <div class="consultation-card">
+                    <div class="consultation-step">2</div>
+                    <div class="consultation-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="consultation-title">Konsultasi dengan Ahli</h3>
+                    <p class="consultation-description">Tim ahli kami akan membantu memilih produk yang tepat</p>
+                </div>
+                
+                <div class="consultation-card">
+                    <div class="consultation-step">3</div>
+                    <div class="consultation-icon">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+                    <h3 class="consultation-title">Dapatkan Rekomendasi</h3>
+                    <p class="consultation-description">Terima rekomendasi produk terbaik untuk bayi Anda</p>
+                </div>
+            </div>
+            
+            <div class="consultation-cta">
+                <button onclick="openWhatsApp('Halo! Saya ingin konsultasi gratis tentang produk bayi. Bisakah Anda membantu?')" class="btn-coral">Mulai Konsultasi Gratis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products-section" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kategori Produk</h2>
+                <p class="section-subtitle">Solusi lengkap kebutuhan bayi dengan produk berkualitas tinggi</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Perawatan Bayi">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <div class="product-icon">
+                                <i data-lucide="baby"></i>
+                            </div>
+                            <h3 class="product-name">Perawatan Bayi</h3>
+                        </div>
+                        <p class="product-description">Popok, sabun, lotion, dan semua kebutuhan perawatan harian</p>
+                        <button onclick="openWhatsApp('Halo! Saya tertarik dengan produk Perawatan Bayi. Bisa konsultasi?')" class="product-btn">Konsultasi Perawatan</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/1257110/pexels-photo-1257110.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Makanan & Susu">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <div class="product-icon">
+                                <i data-lucide="sparkles"></i>
+                            </div>
+                            <h3 class="product-name">Makanan & Susu</h3>
+                        </div>
+                        <p class="product-description">Nutrisi terbaik untuk tumbuh kembang optimal</p>
+                        <button onclick="openWhatsApp('Halo! Saya tertarik dengan produk Makanan & Susu. Bisa konsultasi?')" class="product-btn">Konsultasi Nutrisi</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/1166473/pexels-photo-1166473.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Mainan & Aktivitas">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <div class="product-icon">
+                                <i data-lucide="smile"></i>
+                            </div>
+                            <h3 class="product-name">Mainan & Aktivitas</h3>
+                        </div>
+                        <p class="product-description">Mainan edukatif untuk stimulasi perkembangan</p>
+                        <button onclick="openWhatsApp('Halo! Saya tertarik dengan produk Mainan & Aktivitas. Bisa konsultasi?')" class="product-btn">Konsultasi Mainan</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Pakaian & Fashion">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <div class="product-icon">
+                                <i data-lucide="star"></i>
+                            </div>
+                            <h3 class="product-name">Pakaian & Fashion</h3>
+                        </div>
+                        <p class="product-description">Pakaian nyaman dan stylish untuk si kecil</p>
+                        <button onclick="openWhatsApp('Halo! Saya tertarik dengan produk Pakaian & Fashion. Bisa konsultasi?')" class="product-btn">Konsultasi Fashion</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="section locations-section" style="background-color: var(--color-warm-gray);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Lokasi Toko</h2>
+                <p class="section-subtitle">Kunjungi salah satu dari 4 toko kami di Semarang</p>
+            </div>
+            
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-header">
+                        <div class="location-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3 class="location-name">MomAndChild Simpang Lima</h3>
+                    </div>
+                    <p class="location-address">Jl. Pandanaran No. 123, Semarang</p>
+                    <div class="location-info">
+                        <div class="location-detail">
+                            <i data-lucide="phone"></i>
+                            <span>+62 24 1234567</span>
+                        </div>
+                        <div class="location-detail">
+                            <i data-lucide="clock"></i>
+                            <span>08:00 - 21:00</span>
+                        </div>
+                    </div>
+                    <button onclick="openWhatsApp('Halo! Saya ingin mengunjungi MomAndChild Simpang Lima. Bisa bantu dengan arah?')" class="location-btn">Hubungi Toko</button>
+                </div>
+                
+                <div class="location-card">
+                    <div class="location-header">
+                        <div class="location-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3 class="location-name">MomAndChild Tembalang</h3>
+                    </div>
+                    <p class="location-address">Jl. Prof. Soedarto No. 45, Semarang</p>
+                    <div class="location-info">
+                        <div class="location-detail">
+                            <i data-lucide="phone"></i>
+                            <span>+62 24 1234568</span>
+                        </div>
+                        <div class="location-detail">
+                            <i data-lucide="clock"></i>
+                            <span>08:00 - 21:00</span>
+                        </div>
+                    </div>
+                    <button onclick="openWhatsApp('Halo! Saya ingin mengunjungi MomAndChild Tembalang. Bisa bantu dengan arah?')" class="location-btn">Hubungi Toko</button>
+                </div>
+                
+                <div class="location-card">
+                    <div class="location-header">
+                        <div class="location-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3 class="location-name">MomAndChild Banyumanik</h3>
+                    </div>
+                    <p class="location-address">Jl. Gajah Mada No. 67, Semarang</p>
+                    <div class="location-info">
+                        <div class="location-detail">
+                            <i data-lucide="phone"></i>
+                            <span>+62 24 1234569</span>
+                        </div>
+                        <div class="location-detail">
+                            <i data-lucide="clock"></i>
+                            <span>08:00 - 21:00</span>
+                        </div>
+                    </div>
+                    <button onclick="openWhatsApp('Halo! Saya ingin mengunjungi MomAndChild Banyumanik. Bisa bantu dengan arah?')" class="location-btn">Hubungi Toko</button>
+                </div>
+                
+                <div class="location-card">
+                    <div class="location-header">
+                        <div class="location-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3 class="location-name">MomAndChild Semarang Tengah</h3>
+                    </div>
+                    <p class="location-address">Jl. Pemuda No. 89, Semarang</p>
+                    <div class="location-info">
+                        <div class="location-detail">
+                            <i data-lucide="phone"></i>
+                            <span>+62 24 1234570</span>
+                        </div>
+                        <div class="location-detail">
+                            <i data-lucide="clock"></i>
+                            <span>08:00 - 21:00</span>
+                        </div>
+                    </div>
+                    <button onclick="openWhatsApp('Halo! Saya ingin mengunjungi MomAndChild Semarang Tengah. Bisa bantu dengan arah?')" class="location-btn">Hubungi Toko</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="about-title">Tentang MomAndChild</h2>
+                    <p class="about-description">
+                        Sejak 1999, MomAndChild telah membantu ribuan keluarga di Semarang memilih produk bayi yang tepat. 
+                        Dengan pengalaman 25+ tahun, kami memahami betul kebutuhan bayi dan orang tua Indonesia.
+                    </p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Tahun Pengalaman</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">Lokasi Toko</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Keluarga Terbantu</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Konsultasi Gratis</div>
+                        </div>
+                    </div>
+                    <button onclick="openWhatsApp('Halo! Saya ingin tahu lebih lanjut tentang MomAndChild. Bisa ceritakan?')" class="btn-coral">Hubungi Kami</button>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg?auto=compress&cs=tinysrgb&w=800" alt="MomAndChild Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Tetap Terhubung</h2>
+                <p class="newsletter-subtitle">Dapatkan tips parenting dan update produk terbaru</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Masukkan email Anda" class="newsletter-input">
+                    <button class="btn-coral">Berlangganan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-text"><span class="logo-charcoal">Mom</span><span class="logo-orange">&</span><span class="logo-orange">Child</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Solusi lengkap kebutuhan bayi dengan konsultasi gratis. 
+                        Terpercaya sejak 1999 di Semarang.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Produk</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products">Popok & Perlengkapan</a></li>
+                        <li><a href="#products">Makanan & Susu</a></li>
+                        <li><a href="#products">Mainan & Aktivitas</a></li>
+                        <li><a href="#products">Pakaian & Fashion</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Layanan</h3>
+                    <ul class="footer-links">
+                        <li><a href="#consultation">Konsultasi Gratis</a></li>
+                        <li><a href="#locations">Lokasi Toko</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#contact">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Kontak</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+62 24 1234567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="message-circle"></i>
+                            <span>WhatsApp: +62 812 3456 7890</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Semarang, Jawa Tengah</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MomAndChild Baby Shop. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
